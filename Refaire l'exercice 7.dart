@@ -6,3 +6,12 @@ class Tache {
     nombreTotal++;
   }
 }
+
+void main() {
+  var t1 = Tache("Aller au stade");
+  var t2 = Tache("Faire les atelier de dart et flutter");
+  var t3 = Tache("Nettoyer la chambre");
+
+  print("Nombre total de tache créées : ${Tache.nombreTotal}");
+}
+
